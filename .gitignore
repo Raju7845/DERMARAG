@@ -1,0 +1,27 @@
+# Private files and directories
+private/
+secrets/
+*.key
+*.pem
+.env
+.env.local
+.env.*
+
+# Credentials and config files
+config.json
+credentials.json
+secrets.json
+
+# IDE and system files
+.vscode/
+.idea/
+*.suo
+*.user
+.DS_Store
+Thumbs.db
+
+# Dependencies and build artifacts
+node_modules/
+dist/
+build/
+*.log
